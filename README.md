@@ -1,5 +1,5 @@
  👋 Hey there! I'm an Integrated MCA Student 🚀
-<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Integrated+MCA+Student+%F0%9F%8E%93;Programming+Enthusiast+%F0%9F%92%BB;Math+%7C+Statistics+%7C+Probability+%F0%9F%A7%AE;Multilingual+%F0%9F%8C%8D;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Typing SVG" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Visitors&color=00F7FF&style=for-the-badge" alt="Profile Visitors" /> </p>
+<p align="center"> <img src="<https[ https://www.vecteezy.com/free-photos/cute-baby-panda" alt="Typing SVG](https://www.naturepl.com/cache/pcache2/01739712.jpg)" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Visitors&color=00F7FF&style=for-the-badge" alt="Profile Visitors" /> </p>
 🧑‍💻 About Me
 
 🎓 I'm currently a 1st-semester Integrated MCA student, beginning my journey into Computer Science and exploring the world of programming, mathematics, data, and technology.
