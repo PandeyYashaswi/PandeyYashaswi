@@ -1,6 +1,6 @@
  👋 Hey there! I'm an Integrated MCA Student 🚀
-<p align="center"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0Env8MlEOcxaYWHBkMOjP3xzQWBrfnMyre1kXPAsqnGwUvD78u4EHr5E&s=10" alt="Typing SVG](https://www.naturepl.com/cache/pcache2/01739712.jpg)" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Visitors&color=00F7FF&style=for-the-badge" alt="Profile Visitors" /> </p>
-🧑‍💻 About Me
+<p align="center"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0Env8MlEOcxaYWHBkMOjP3xzQWBrfnMyre1kXPAsqnGwUvD78u4EHr5E&s=10" alt="" /> </p> <p align="center"> <img src=" xyz.pvt" /> </p>
+🧑‍💻 About Methis is pandas image
 
 🎓 I'm currently a 1st-semester Integrated MCA student, beginning my journey into Computer Science and exploring the world of programming, mathematics, data, and technology.
 
