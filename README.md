@@ -1,5 +1,5 @@
  👋 Hey there! I'm an Integrated MCA Student 🚀
-<p align="center"> <img src="<http[s[://www.vecteezy.com/free-photos/cute-baby-panda](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLBgKvYeemFPPDxySiVD4n3HHRl0C8L49St-OktSZyxFDqHdYyS8bULX-P&s=10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyNaqR-VKpgJeUBc5hQuwiZLr-xh1B4VECZibpGojMTo_AmD2M2urjXNc&s=10)" alt="Typing SVG](https://www.naturepl.com/cache/pcache2/01739712.jpg)" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Visitors&color=00F7FF&style=for-the-badge" alt="Profile Visitors" /> </p>
+<p align="center"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0Env8MlEOcxaYWHBkMOjP3xzQWBrfnMyre1kXPAsqnGwUvD78u4EHr5E&s=10" alt="Typing SVG](https://www.naturepl.com/cache/pcache2/01739712.jpg)" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Visitors&color=00F7FF&style=for-the-badge" alt="Profile Visitors" /> </p>
 🧑‍💻 About Me
 
 🎓 I'm currently a 1st-semester Integrated MCA student, beginning my journey into Computer Science and exploring the world of programming, mathematics, data, and technology.
